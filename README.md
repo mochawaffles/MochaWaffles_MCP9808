@@ -1,11 +1,14 @@
 # MochaWaffles MCP9808
-Arduino library for the MCP9808 I2C temperature sensor from Microchip Technology
+Arduino library for the MCP9808 I2C temperature sensor from Microchip Technology \ 
 Easy to startup:
 ```
 #include "MochaWaffles_MCP9808.h"
 MochaWaffles_MCP9808 mcp = MochaWaffles_MCP9808();
+
+void setup() {
 Serial.begin(9600);
 mcp.set_resolution(3);
+}
 ```
 
 
