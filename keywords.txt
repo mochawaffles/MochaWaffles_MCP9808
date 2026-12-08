@@ -1,0 +1,4 @@
+MochaWaffles_MCP9808 KEYWORD1
+read_temperature    KEYWORD2
+read_temperature_F  KEYWORD2
+set_resolution  KEYWORD2
